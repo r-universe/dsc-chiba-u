@@ -5,3 +5,6 @@
 [submodule "fbrglm"]
 	path = fbrglm
 	url = https://github.com/dsc-chiba-u/fbrglm
+[submodule "sharedimp"]
+	path = sharedimp
+	url = https://github.com/dsc-chiba-u/sharedimp-r
